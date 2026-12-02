@@ -17,3 +17,4 @@
 - [x] Make each service detail page content and SEO editable in the Services editor
 - [x] Add four new service detail routes to generated and checked-in sitemaps
 - [x] Verify Services cards, detail pages, CMS fields, and build output
+- [ ] Review uploaded website change brief (held pending confirmation because the active request is standalone-only)
