@@ -17,4 +17,4 @@
 - [x] Make each service detail page content and SEO editable in the Services editor
 - [x] Add four new service detail routes to generated and checked-in sitemaps
 - [x] Verify Services cards, detail pages, CMS fields, and build output
-- [ ] Review uploaded website change brief (held pending confirmation because the active request is standalone-only)
+- [ ] Apply uploaded live-site brief: trailing-slash canonical/social/sitemap/internal URLs, ABP Interiors branding and unique titles, share-image and image-alt CMS support, project SEO fields, editable contact details, admin noindex; preserve existing content and media
