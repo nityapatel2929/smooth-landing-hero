@@ -28,6 +28,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content?: string
           cover_image_url?: string | null
@@ -68,6 +69,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer: string
           blog_post_id?: string | null
@@ -110,6 +112,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -132,21 +135,22 @@ export type Database = {
       }
       page_content: {
         Row: {
-          content: Json
+          content: NonNullable<Json>
           created_at: string
           id: string
           page_key: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          content?: Json
+          content?: NonNullable<Json>
           created_at?: string
           id?: string
           page_key: string
           updated_at?: string
         }
         Update: {
-          content?: Json
+          content?: NonNullable<Json>
           created_at?: string
           id?: string
           page_key?: string
@@ -156,35 +160,44 @@ export type Database = {
       }
       projects: {
         Row: {
+          area: string | null
           category: string
           challenge: string
+          city: string | null
+          cover_image_alt: string | null
           cover_image_url: string | null
           created_at: string
           description: string
-          features: Json
-          gallery: Json
+          features: NonNullable<Json>
+          gallery: NonNullable<Json>
           id: string
           is_visible: boolean
           location: string | null
           project_date: string | null
+          scope: string | null
           slug: string
           solution: string
           sort_order: number
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
+          area?: string | null
           category?: string
           challenge?: string
+          city?: string | null
+          cover_image_alt?: string | null
           cover_image_url?: string | null
           created_at?: string
           description?: string
-          features?: Json
-          gallery?: Json
+          features?: NonNullable<Json>
+          gallery?: NonNullable<Json>
           id?: string
           is_visible?: boolean
           location?: string | null
           project_date?: string | null
+          scope?: string | null
           slug: string
           solution?: string
           sort_order?: number
@@ -192,17 +205,21 @@ export type Database = {
           updated_at?: string
         }
         Update: {
+          area?: string | null
           category?: string
           challenge?: string
+          city?: string | null
+          cover_image_alt?: string | null
           cover_image_url?: string | null
           created_at?: string
           description?: string
-          features?: Json
-          gallery?: Json
+          features?: NonNullable<Json>
+          gallery?: NonNullable<Json>
           id?: string
           is_visible?: boolean
           location?: string | null
           project_date?: string | null
+          scope?: string | null
           slug?: string
           solution?: string
           sort_order?: number
@@ -230,6 +247,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           cta_label?: string
@@ -273,27 +291,30 @@ export type Database = {
           address: string
           business_name: string
           created_at: string
+          default_share_image_url: string | null
           email: string
           favicon_url: string | null
           id: string
           logo_url: string | null
           phone: string
           singleton: boolean
-          social_links: Json
+          social_links: NonNullable<Json>
           updated_at: string
           whatsapp_number: string
         }
+        ComputedFields: never
         Insert: {
           address?: string
           business_name?: string
           created_at?: string
+          default_share_image_url?: string | null
           email?: string
           favicon_url?: string | null
           id?: string
           logo_url?: string | null
           phone?: string
           singleton?: boolean
-          social_links?: Json
+          social_links?: NonNullable<Json>
           updated_at?: string
           whatsapp_number?: string
         }
@@ -301,13 +322,14 @@ export type Database = {
           address?: string
           business_name?: string
           created_at?: string
+          default_share_image_url?: string | null
           email?: string
           favicon_url?: string | null
           id?: string
           logo_url?: string | null
           phone?: string
           singleton?: boolean
-          social_links?: Json
+          social_links?: NonNullable<Json>
           updated_at?: string
           whatsapp_number?: string
         }
@@ -326,6 +348,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -359,6 +382,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -378,7 +402,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      claim_first_admin: { Args: never; Returns: boolean }
+      claim_first_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       app_role: "admin" | "moderator" | "user"
