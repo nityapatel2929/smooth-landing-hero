@@ -8,19 +8,20 @@ export type Project = Tables<'projects'>;
 export type Testimonial = Tables<'testimonials'>;
 export type BlogPost = Tables<'blog_posts'>;
 export type Faq = Tables<'faqs'>;
-export type GalleryItem = { url: string; caption?: string };
+export type GalleryItem = { url: string; caption?: string; alt_text?: string };
 
 export const fallbackSettings: SiteSettings = {
   id: 'fallback',
   singleton: true,
-  business_name: 'ABP Interior',
-  phone: '+91 9377640080',
+  business_name: 'ABP Interiors',
+  phone: '093776 40080',
   whatsapp_number: '+919377640080',
   email: 'arvindpatel5862@gmail.com',
-  address: 'G19 Satva Elegance, Silverstar Char Rasta, Chandlodiya, Ahmedabad, Gujarat',
+  address: 'ABP Interiors, silver star, SATVA ELEGANCE, g19, Char Rasta, Ahmedabad, Gujarat 380061',
   social_links: {},
   logo_url: null,
   favicon_url: null,
+  default_share_image_url: null,
   created_at: '',
   updated_at: '',
 };

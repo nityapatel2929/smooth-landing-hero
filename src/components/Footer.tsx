@@ -27,21 +27,21 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2">
               <li><Link to="/" className="text-gray-400 hover:text-white transition-colors">Home</Link></li>
-              <li><Link to="/services" className="text-gray-400 hover:text-white transition-colors">Services</Link></li>
-              <li><Link to="/projects" className="text-gray-400 hover:text-white transition-colors">Projects</Link></li>
-              <li><Link to="/about" className="text-gray-400 hover:text-white transition-colors">About Us</Link></li>
-              <li><Link to="/blog" className="text-gray-400 hover:text-white transition-colors">Blog</Link></li>
-              <li><Link to="/contact" className="text-gray-400 hover:text-white transition-colors">Contact</Link></li>
+              <li><Link to="/services/" className="text-gray-400 hover:text-white transition-colors">Services</Link></li>
+              <li><Link to="/projects/" className="text-gray-400 hover:text-white transition-colors">Projects</Link></li>
+              <li><Link to="/about/" className="text-gray-400 hover:text-white transition-colors">About Us</Link></li>
+              <li><Link to="/blog/" className="text-gray-400 hover:text-white transition-colors">Blog</Link></li>
+              <li><Link to="/contact/" className="text-gray-400 hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </div>
           
           <div>
             <h4 className="text-lg font-semibold mb-4">Services</h4>
             <ul className="space-y-2">
-              <li><Link to="/plywood-hardware-ahmedabad" className="text-gray-400 hover:text-white">Plywood &amp; Hardware</Link></li>
-              <li><Link to="/residential-interior-construction" className="text-gray-400 hover:text-white">Residential Interiors</Link></li>
-              <li><Link to="/commercial-interior-construction" className="text-gray-400 hover:text-white">Commercial Interiors</Link></li>
-              <li><Link to="/interior-construction-ahmedabad" className="text-gray-400 hover:text-white">Interior Construction</Link></li>
+              <li><Link to="/plywood-hardware-ahmedabad/" className="text-gray-400 hover:text-white">Plywood &amp; Hardware</Link></li>
+              <li><Link to="/residential-interior-construction/" className="text-gray-400 hover:text-white">Residential Interiors</Link></li>
+              <li><Link to="/commercial-interior-construction/" className="text-gray-400 hover:text-white">Commercial Interiors</Link></li>
+              <li><Link to="/interior-construction-ahmedabad/" className="text-gray-400 hover:text-white">Interior Construction</Link></li>
             </ul>
           </div>
           

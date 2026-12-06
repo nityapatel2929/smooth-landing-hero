@@ -19,7 +19,8 @@ const ServiceLanding = lazy(() => import('./pages/ServiceLanding'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 function AdminRoute() {
-  usePageSeo({ title: 'Admin | ABP Interior', description: 'ABP Interior content management.', path: '/admin', robots: 'noindex, nofollow' });
+  const location = useLocation();
+  usePageSeo({ title: 'Admin', description: 'ABP Interiors content management.', path: location.pathname, robots: 'noindex, nofollow' });
   return <Admin />;
 }
 
