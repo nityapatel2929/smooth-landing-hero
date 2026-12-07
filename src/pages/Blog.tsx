@@ -28,7 +28,7 @@ export default function Blog() {
                 {post.published_at && <p className="text-sm text-gray-500 mb-2">{new Date(post.published_at).toLocaleDateString()}</p>}
                 <h2 className="text-xl font-bold mb-3">{post.title}</h2>
                 {post.seo_description && <p className="text-gray-600 mb-4 line-clamp-3">{post.seo_description}</p>}
-                <Link to={`/blog/${post.slug}`} className="mt-auto inline-flex items-center text-primary font-semibold">Read article <ArrowRight className="ml-2 w-4 h-4" /></Link>
+                <Link to={`/blog/${encodeURIComponent(post.slug)}/`} className="mt-auto inline-flex items-center text-primary font-semibold">Read article <ArrowRight className="ml-2 w-4 h-4" /></Link>
               </div>
             </article>
           ))}

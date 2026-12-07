@@ -4,6 +4,7 @@ import { createBreadcrumbSchema, serviceSeoPages } from '@/lib/seo-content';
 import { usePageSeo } from '@/lib/seo';
 import { useEffect, useState } from 'react';
 import { getVisibleServices, type Service } from '@/lib/cms';
+import { normalizePublicPath } from '@/lib/seo-content';
 
 export default function ServiceLanding() {
   const location = useLocation();
@@ -28,14 +29,14 @@ export default function ServiceLanding() {
     ],
   } : null;
   usePageSeo({
-    title: page?.title ?? 'Service not found | ABP Interior',
+    title: page?.title ?? 'Service not found',
     description: page?.description ?? 'The requested service page could not be found.',
     path: page ? `${page.path}/` : '/404',
     robots: page ? 'index, follow' : 'noindex, follow',
     structuredData,
   });
 
-  if (!page) return <div className="mx-auto max-w-4xl px-4 py-24"><h1 className="text-3xl font-bold">Service not found</h1><Link className="mt-5 inline-block text-primary" to="/services">Browse services</Link></div>;
+  if (!page) return <div className="mx-auto max-w-4xl px-4 py-24"><h1 className="text-3xl font-bold">Service not found</h1><Link className="mt-5 inline-block text-primary" to="/services/">Browse services</Link></div>;
 
   return (
     <div className="pt-16 min-h-screen">
@@ -51,10 +52,10 @@ export default function ServiceLanding() {
         <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
           {page.related.map((relatedSlug) => {
             const relatedPage = serviceSeoPages.find((item) => item.path === `/${relatedSlug}`);
-            return relatedPage ? <li key={relatedSlug}><Link className="font-medium text-primary underline-offset-4 hover:underline" to={relatedPage.path}>{relatedPage.h1}</Link></li> : null;
+            return relatedPage ? <li key={relatedSlug}><Link className="font-medium text-primary underline-offset-4 hover:underline" to={normalizePublicPath(relatedPage.path)}>{relatedPage.h1}</Link></li> : null;
           })}
         </ul>
-        <Link to="/contact" className="mt-10 inline-flex rounded-md bg-primary px-6 py-3 font-semibold text-white">Discuss your project</Link>
+        <Link to="/contact/" className="mt-10 inline-flex rounded-md bg-primary px-6 py-3 font-semibold text-white">Discuss your project</Link>
       </section>
     </div>
   );
